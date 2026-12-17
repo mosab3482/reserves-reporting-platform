@@ -112,7 +112,7 @@ flowchart LR
 
 - **Derived, never stored.** Consolidated reports are calculated from approved reports on request. Archived years cannot change, so their results are cached in memory and served with an `ETag`.
 - **One model, three outputs.** The page, the Excel workbook and the slides read the same report model, and a chart reads the cells of the table it belongs to. They cannot disagree by construction, and the project's checker verifies it: 5,713 slide-to-database checks passed in the demonstration year.
-- **Reference fidelity.** The report tables follow 2B OPCO's reference workbook table by table, including its colours and chart types, and the calculation check against that workbook can be repeated with a script.
+- **Reference fidelity.** The report tables follow the reference workbook used at 2B OPCO, ARPR's first user, table by table, including its colours and chart types, and the calculation check against that workbook can be repeated with a script.
 - **Live preview.** When the administrator types a value on a report page, the page sends the draft to a preview endpoint that returns the report as it would be once saved, without writing anything. Only the changed cells are replaced, so focus, caret and scroll position stay where they were.
 - **Native Excel charts.** ExcelJS cannot write charts, so the workbook is produced first and the chart XML parts (3-D pies, waterfalls, line and column charts) are then added to the package with JSZip.
 

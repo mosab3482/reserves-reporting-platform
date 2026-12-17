@@ -19,9 +19,9 @@ The workflow screenshots were taken while the steps were carried out in the appl
 
 ## Company branding
 
-The application was built for 2B Operating Company (2B OPCO). Its name, logo and the national flag appear where the application shows them: in the heading of the Cluster Summary, and in the header of every generated slide and of the Presentation page. They are published with the company's permission and were not altered.
+2B Operating Company (2B OPCO) is the first company to use ARPR. In that deployment the application shows the company's name, logo and the national flag: in the heading of the Cluster Summary, and in the header of every generated slide and of the Presentation page. They are published with 2B OPCO's permission and were not altered.
 
-Only the figures are invented. They do not represent 2B OPCO's actual reserves or resources.
+ARPR itself, and all rights to it, belong to its developers. Only the figures in the screenshots are invented; they do not represent 2B OPCO's actual reserves or resources.
 
 ---
 

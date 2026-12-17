@@ -10,7 +10,7 @@ Eight problems that shaped the platform, each with the reason it was hard and wh
 
 **Problem.** The same totals appear on the report pages, in the Excel workbook and on a 61-slide review deck. In the old process each one was built separately, so they could disagree.
 
-**Why it was hard.** The calculations follow the company's reference workbook, including some rules that are not obvious. For example, the recovery factor of a data row is not calculated the same way as the recovery factor of its subtotal. Three renderers each have their own constraints: HTML tables and SVG charts, Excel sheets and charts, and fixed-size slides.
+**Why it was hard.** The calculations follow the reference workbook of ARPR's first user, including some rules that are not obvious. For example, the recovery factor of a data row is not calculated the same way as the recovery factor of its subtotal. Three renderers each have their own constraints: HTML tables and SVG charts, Excel sheets and charts, and fixed-size slides.
 
 **Approach.** Calculate once and render many times. Loaders run one aggregate SQL query per dataset; pure functions apply the formulas; a builder per report type assembles a single report model of tables, charts and notes. The page, the Excel exporter and the slide generator only read that model, and a chart reads the cells of the table it belongs to rather than recalculating them.
 

@@ -4,7 +4,7 @@
 
 ### Annual oil and gas reserves reporting, from field entry to the approved final report
 
-A full-stack web application built for **2B Operating Company (2B OPCO)** that replaces a spreadsheet-based annual review of petroleum reserves and resources. Field engineers enter and explain their figures, an administrator reviews and approves them, and the final report, the year-on-year change analysis and the review deck are calculated from the approved data.
+**ARPR** (Annual Review of Petroleum Resources) is a full-stack web application that replaces a spreadsheet-based annual review of petroleum reserves and resources. Field engineers enter and explain their figures, an administrator reviews and approves them, and the final report, the year-on-year change analysis and the review deck are calculated from the approved data. ARPR is an independent product; its first deployment is in use at **2B Operating Company (2B OPCO)**.
 
 ![Node.js 20](https://img.shields.io/badge/Node.js-20-339933?logo=nodedotjs&logoColor=white) ![Express 5](https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white) ![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white) ![Prisma 6](https://img.shields.io/badge/Prisma-6-2D3748?logo=prisma&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white) ![Tests](https://img.shields.io/badge/tests-1%2C711%20passing-2E7D5B) ![Source](https://img.shields.io/badge/source%20code-private-lightgrey)
 
@@ -14,13 +14,15 @@ A full-stack web application built for **2B Operating Company (2B OPCO)** that r
 
 <p align="center"><img src="docs/images/hero-overview.png" alt="The administrator's Overview: what still blocks the year, key figures, report progress by block and the reports waiting longest for review" width="100%"></p>
 
-> **Note.** **The source code is private**: the application was built for 2B Operating Company (2B OPCO), whose name and logo appear here with permission. This repository presents the product, its workflows and its engineering without the code.
+> **Note.** **ARPR is an independent product.** The software and all rights to it belong to its developers; it is not owned by, or made exclusively for, any company that uses it. 2B Operating Company (2B OPCO) is the first company to use ARPR, and its name and logo appear here with permission.
+> **The source code is private.** This repository presents the product, its workflows and its engineering without the code.
 > Every screenshot comes from the running application, filled with **fictional demonstration data**: the fields, people and figures are invented and are not 2B OPCO's actual reserves. A walkthrough or a code review is available on request.
 
 ## At a glance
 
 | Area | Detail |
 |---|---|
+| **Status** | Independent product owned by its developers; in use at 2B OPCO, its first user, and planned for other operators |
 | **Users** | Three roles: field owners (reservoir engineers), an administrator, and a read-only account for government reviewers |
 | **Domain** | PRMS reserves and contingent resources for producing, under-development, tested and untested fields, plus prospects and leads |
 | **Reporting** | 9 report types, including a final report of 33 numbered tables and a generated review deck of 61 slides in the demonstration year |
@@ -168,9 +170,9 @@ A few of the problems that shaped the design. The [engineering page](docs/engine
 
 ## About the developer
 
-I'm **Mosab Mohammed Alawad**, a full-stack developer. I was the lead developer of this platform and designed and built it end to end: the database schema and migrations, the API, security, the frontend, the automated tests, the Docker deployment and the documentation.
+I'm **Mosab Mohammed Alawad**, a full-stack developer. ARPR is my own product, co-owned with a partner, and I was its lead developer. I designed and built it end to end: the database schema and migrations, the API, security, the frontend, the automated tests, the Docker deployment and the documentation.
 
-The requirements came from 2B OPCO's existing material: the yearly workbook, the Word field report and the review slide deck. The application reproduces them table by table as calculated reports, and the comparison was documented and checked against the reference workbook. The core of the work was turning those reporting rules (reserves and contingent resources by field category, and the reasons behind every year-on-year change) into calculated reports, checks and an approval process.
+The first set of requirements came from the material used at 2B OPCO, ARPR's first user: the yearly workbook, the Word field report and the review slide deck. The application reproduces them table by table as calculated reports, and the comparison was documented and checked against the reference workbook. The core of the work was turning those reporting rules (reserves and contingent resources by field category, and the reasons behind every year-on-year change) into calculated reports, checks and an approval process.
 
 ## Contact
 
@@ -178,4 +180,4 @@ The requirements came from 2B OPCO's existing material: the yearly workbook, the
 - **GitHub:** [github.com/mosab3482](https://github.com/mosab3482)
 - **Questions about this project:** [open an issue](https://github.com/mosab3482/reserves-reporting-platform/issues)
 
-A live walkthrough of the application, or a code review session, can be arranged on request.
+A live walkthrough of the application, or a code review session, can be arranged on request. Companies interested in using ARPR for their own annual review are welcome to get in touch.
